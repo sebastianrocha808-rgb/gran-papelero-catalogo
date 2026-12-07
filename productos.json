@@ -270,15 +270,6 @@
     "sort_index": 33
   },
   {
-    "ref": 34,
-    "name": "Nombre por confirmar",
-    "category": "Librería",
-    "page": 4,
-    "image": "imagenes/producto_0034.jpg",
-    "photo": "imagenes/foto_0034.jpg",
-    "sort_index": 34
-  },
-  {
     "ref": 37,
     "name": "JUVENTUD EN ÉXTASIS",
     "category": "Librería",
@@ -2086,60 +2077,6 @@
     "image": "imagenes/producto_0315.jpg",
     "photo": "imagenes/foto_0315.jpg",
     "sort_index": 315
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0316.jpg",
-    "photo": "imagenes/foto_0316.jpg",
-    "sort_index": 316
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0317.jpg",
-    "photo": "imagenes/foto_0317.jpg",
-    "sort_index": 317
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0318.jpg",
-    "photo": "imagenes/foto_0318.jpg",
-    "sort_index": 318
-  },
-  {
-    "ref": 3,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0319.jpg",
-    "photo": "imagenes/foto_0319.jpg",
-    "sort_index": 319
-  },
-  {
-    "ref": 6,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0320.jpg",
-    "photo": "imagenes/foto_0320.jpg",
-    "sort_index": 320
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0321.jpg",
-    "photo": "imagenes/foto_0321.jpg",
-    "sort_index": 321
   },
   {
     "ref": null,
@@ -4014,24 +3951,6 @@
     "sort_index": 545
   },
   {
-    "ref": 547,
-    "name": "Nombre por confirmar",
-    "category": "Variedades",
-    "page": 61,
-    "image": "imagenes/producto_0546.jpg",
-    "photo": "imagenes/foto_0546.jpg",
-    "sort_index": 546
-  },
-  {
-    "ref": 548,
-    "name": "Nombre por confirmar",
-    "category": "Variedades",
-    "page": 61,
-    "image": "imagenes/producto_0547.jpg",
-    "photo": "imagenes/foto_0547.jpg",
-    "sort_index": 547
-  },
-  {
     "ref": 549,
     "name": "LLAVEROS DE CORAZON METALIZADOS",
     "category": "Variedades",
@@ -4167,60 +4086,6 @@
     "sort_index": 567
   },
   {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0577.jpg",
-    "photo": "imagenes/foto_0577.jpg",
-    "sort_index": 577
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0578.jpg",
-    "photo": "imagenes/foto_0578.jpg",
-    "sort_index": 578
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0579.jpg",
-    "photo": "imagenes/foto_0579.jpg",
-    "sort_index": 579
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0580.jpg",
-    "photo": "imagenes/foto_0580.jpg",
-    "sort_index": 580
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0581.jpg",
-    "photo": "imagenes/foto_0581.jpg",
-    "sort_index": 581
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0582.jpg",
-    "photo": "imagenes/foto_0582.jpg",
-    "sort_index": 582
-  },
-  {
     "ref": 1,
     "name": "PINTO x 1.000",
     "category": "Catálogo general",
@@ -4237,60 +4102,6 @@
     "image": "imagenes/producto_0585.jpg",
     "photo": "imagenes/foto_0585.jpg",
     "sort_index": 585
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 67,
-    "image": "imagenes/producto_0595.jpg",
-    "photo": "imagenes/foto_0595.jpg",
-    "sort_index": 595
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 67,
-    "image": "imagenes/producto_0596.jpg",
-    "photo": "imagenes/foto_0596.jpg",
-    "sort_index": 596
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 67,
-    "image": "imagenes/producto_0597.jpg",
-    "photo": "imagenes/foto_0597.jpg",
-    "sort_index": 597
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 67,
-    "image": "imagenes/producto_0598.jpg",
-    "photo": "imagenes/foto_0598.jpg",
-    "sort_index": 598
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 67,
-    "image": "imagenes/producto_0599.jpg",
-    "photo": "imagenes/foto_0599.jpg",
-    "sort_index": 599
-  },
-  {
-    "ref": null,
-    "name": "Nombre por confirmar",
-    "category": "Catálogo general",
-    "page": 67,
-    "image": "imagenes/producto_0600.jpg",
-    "photo": "imagenes/foto_0600.jpg",
-    "sort_index": 600
   },
   {
     "ref": null,
