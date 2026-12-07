@@ -2080,20 +2080,11 @@
   },
   {
     "ref": null,
-    "name": "MARCADOR Y",
+    "name": "MARCADOR BORRABLE KLIPP X8",
     "category": "Catálogo general",
     "page": 36,
-    "image": "imagenes/producto_0323.jpg",
-    "photo": "imagenes/foto_0323.jpg",
-    "sort_index": 323
-  },
-  {
-    "ref": null,
-    "name": "KLIPP BORRABLE",
-    "category": "Catálogo general",
-    "page": 36,
-    "image": "imagenes/producto_0324.jpg",
-    "photo": "imagenes/foto_0324.jpg",
+    "image": "imagenes/producto_0324_klipp_borrable.webp",
+    "photo": "imagenes/foto_0324_klipp_borrable.webp",
     "sort_index": 324
   },
   {
@@ -4033,7 +4024,7 @@
   },
   {
     "ref": 563,
-    "name": "INFRADOR ELECTRICO DE GLOBOS",
+    "name": "INFLADOR ELÉCTRICO DE GLOBOS",
     "category": "Variedades",
     "page": 63,
     "image": "imagenes/producto_0562.jpg",
@@ -4060,7 +4051,7 @@
   },
   {
     "ref": 566,
-    "name": "GANCHOS PARA ROPAFULLER PINTO",
+    "name": "GANCHOS PARA ROPA FULLER PINTO",
     "category": "Variedades",
     "page": 63,
     "image": "imagenes/producto_0565.jpg",
@@ -4087,7 +4078,7 @@
   },
   {
     "ref": 1,
-    "name": "PINTO x 1.000",
+    "name": "SUAVIZANTE PINTO ECO FLORAL",
     "category": "Catálogo general",
     "page": 65,
     "image": "imagenes/producto_0584_pinto_suavizante.webp",
@@ -4096,16 +4087,7 @@
   },
   {
     "ref": null,
-    "name": "cm",
-    "category": "Catálogo general",
-    "page": 65,
-    "image": "imagenes/producto_0585.jpg",
-    "photo": "imagenes/foto_0585.jpg",
-    "sort_index": 585
-  },
-  {
-    "ref": null,
-    "name": "ESCOBA Y CONVENCIONAL",
+    "name": "ESCOBA CONVENCIONAL",
     "category": "Catálogo general",
     "page": 67,
     "image": "imagenes/producto_0602_escoba.webp",
