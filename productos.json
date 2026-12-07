@@ -6073,5 +6073,68 @@
     "image": "imagenes/producto_0844.jpg",
     "photo": "imagenes/foto_0844.jpg",
     "sort_index": 844
+  },
+  {
+    "ref": 849,
+    "name": "PELOTAS SENSORIALES PARA BEBÉ X6",
+    "category": "Variedades",
+    "page": 95,
+    "image": "imagenes/producto_0845.webp",
+    "photo": "imagenes/foto_0845.webp",
+    "sort_index": 845
+  },
+  {
+    "ref": 850,
+    "name": "XILÓFONO INFANTIL CON RELOJ 5 TONOS",
+    "category": "Variedades",
+    "page": 95,
+    "image": "imagenes/producto_0846.webp",
+    "photo": "imagenes/foto_0846.webp",
+    "sort_index": 846
+  },
+  {
+    "ref": 851,
+    "name": "PLASTILINA COLOR DOUGH 16 COLORES",
+    "category": "Escolar",
+    "page": 95,
+    "image": "imagenes/producto_0847.webp",
+    "photo": "imagenes/foto_0847.webp",
+    "sort_index": 847
+  },
+  {
+    "ref": 852,
+    "name": "PISTA DE DINOSAURIO CON CARRITO 30 PIEZAS",
+    "category": "Variedades",
+    "page": 95,
+    "image": "imagenes/producto_0848.webp",
+    "photo": "imagenes/foto_0848.webp",
+    "sort_index": 848
+  },
+  {
+    "ref": 853,
+    "name": "MUÑECAS FASHION HAPPY DOLL - MODELOS SURTIDOS",
+    "category": "Variedades",
+    "page": 95,
+    "image": "imagenes/producto_0849.webp",
+    "photo": "imagenes/foto_0849.webp",
+    "sort_index": 849
+  },
+  {
+    "ref": 854,
+    "name": "TREN ROSADO CON MUÑECA HAPPY TRAVEL",
+    "category": "Variedades",
+    "page": 95,
+    "image": "imagenes/producto_0850.webp",
+    "photo": "imagenes/foto_0850.webp",
+    "sort_index": 850
+  },
+  {
+    "ref": 855,
+    "name": "MUÑECAS PRINCESAS MY FIRST - MODELOS SURTIDOS",
+    "category": "Variedades",
+    "page": 95,
+    "image": "imagenes/producto_0851.webp",
+    "photo": "imagenes/foto_0851.webp",
+    "sort_index": 851
   }
 ]
