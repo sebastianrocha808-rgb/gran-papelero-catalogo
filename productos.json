@@ -4090,8 +4090,8 @@
     "name": "PINTO x 1.000",
     "category": "Catálogo general",
     "page": 65,
-    "image": "imagenes/producto_0584.jpg",
-    "photo": "imagenes/foto_0584.jpg",
+    "image": "imagenes/producto_0584_pinto_suavizante.webp",
+    "photo": "imagenes/foto_0584_pinto_suavizante.webp",
     "sort_index": 584
   },
   {
@@ -4108,8 +4108,8 @@
     "name": "ESCOBA Y CONVENCIONAL",
     "category": "Catálogo general",
     "page": 67,
-    "image": "imagenes/producto_0602.jpg",
-    "photo": "imagenes/foto_0602.jpg",
+    "image": "imagenes/producto_0602_escoba.webp",
+    "photo": "imagenes/foto_0602_escoba.webp",
     "sort_index": 602
   },
   {
@@ -4117,8 +4117,8 @@
     "name": "TRAPERO",
     "category": "Catálogo general",
     "page": 67,
-    "image": "imagenes/producto_0603.jpg",
-    "photo": "imagenes/foto_0603.jpg",
+    "image": "imagenes/producto_0603_trapero.webp",
+    "photo": "imagenes/foto_0603_trapero.webp",
     "sort_index": 603
   },
   {
